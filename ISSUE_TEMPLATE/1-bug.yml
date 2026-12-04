@@ -1,0 +1,66 @@
+name: Bug
+description: Behavior that is not correct.
+title: "UI - CO - "
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues and the open epics first. If an issue for the same problem exists, add a comment to it.
+        Title format: `AREA - PROJECT - Description` (for example `API - NX - Payment returns 400 for valid IBAN`).
+        Do not put secrets, passwords, API keys or customer data in the issue.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Tell what the problem is and why it is important.
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Layer that makes the error
+      description: Find which layer makes the error before you continue.
+      options:
+        - User interface
+        - Our backend
+        - External provider
+        - Not known yet
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Give the environment (DEV or PRO), the endpoint, the request and the response. Remove secret values.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Give the files, endpoints or screens.
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      value: |
+        - [ ] 
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        After you create the issue, set these fields in the sidebar:
+        - **Priority** (issue) and **Priority** (project) with the same level: Urgent/P0, High/P1, Medium/P2, Low/P3.
+        - **Size** (project) and **Effort** (issue): S/Low (less than 2 days), M/Medium (2 to 3 days), L/High (more than 3 days).
+        - **Milestone**, **parent epic**, **project** and **assignee**.

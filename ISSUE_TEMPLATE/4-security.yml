@@ -1,0 +1,59 @@
+name: Security finding
+description: A vulnerability or a security weakness.
+title: "SEC - CO - "
+type: Bug
+labels: ["security"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not use this form in a public repository.** For a public repository, use *Security → Report a vulnerability*.
+        Do not put secrets, passwords, API keys, tokens or customer data in the issue. If a secret is exposed, tell the security owner of the repository immediately.
+        Title format: `SEC - PROJECT - Description`.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk
+      description: Tell what an attacker can do and what the effect is.
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Location
+      description: Give the files and lines, endpoints or settings.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      description: Write the UI tasks and the backend tasks separately.
+      value: |
+        - [ ] 
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        After you create the issue, set these fields in the sidebar:
+        - **Priority** (issue) and **Priority** (project) with the same level: Urgent/P0, High/P1, Medium/P2, Low/P3.
+        - **Size** (project) and **Effort** (issue): S/Low (less than 2 days), M/Medium (2 to 3 days), L/High (more than 3 days).
+        - **Milestone**, **parent epic**, **project** and **assignee**.
