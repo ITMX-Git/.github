@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         **Do not use this form in a public repository.** For a public repository, use *Security → Report a vulnerability*.
-        Do not put secrets, passwords, API keys, tokens or customer data in the issue. If a secret is exposed, tell Sergio immediately.
+        Do not put secrets, passwords, API keys, tokens or customer data in the issue. If a secret is exposed, tell the security owner of the repository immediately.
         Title format: `SEC - PROJECT - Description`.
   - type: dropdown
     id: severity

@@ -23,8 +23,8 @@ body:
       description: Find which layer makes the error before you continue.
       options:
         - User interface
-        - Our backend (Nexus)
-        - External provider (FTL, BNext, OpenPayd, other)
+        - Our backend
+        - External provider
         - Not known yet
     validations:
       required: true
