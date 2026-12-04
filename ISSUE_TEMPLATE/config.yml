@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Issues and Planning guide
+    url: https://github.com/ITMX-Git/c200.info/blob/main/docs/guides/github-workflow/issues-and-planning.md
+    about: Read the rules for titles, priority, size and status before you open an issue.

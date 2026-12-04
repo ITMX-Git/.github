@@ -1,0 +1,38 @@
+name: Task or chore
+description: Necessary work that does not change behavior for users (configuration, investigation, maintenance).
+title: "OPS - CO - "
+type: Task
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search the open issues and the open epics first.
+        Title format: `AREA - PROJECT - Description`. If the work is small maintenance, change the type to **Chore** after you create the issue.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Tell what the work is and why it is necessary.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Tasks
+      value: |
+        - [ ] 
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        After you create the issue, set these fields in the sidebar:
+        - **Priority** (issue) and **Priority** (project) with the same level: Urgent/P0, High/P1, Medium/P2, Low/P3.
+        - **Size** (project) and **Effort** (issue): S/Low (less than 2 days), M/Medium (2 to 3 days), L/High (more than 3 days).
+        - **Milestone**, **parent epic**, **project** and **assignee**.
